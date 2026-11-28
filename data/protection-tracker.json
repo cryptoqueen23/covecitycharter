@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2023-1",
+    "proposition": "B",
+    "section": "3.18",
+    "en": "Recall enforcement",
+    "es": "Ejecución de revocación",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  },
+  {
+    "id": "2023-2",
+    "proposition": "D",
+    "section": "6.02.1",
+    "en": "Budget amendment procedures",
+    "es": "Procedimientos de modificación presupuestaria",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  },
+  {
+    "id": "2023-3",
+    "proposition": "D",
+    "section": "6.02.2",
+    "en": "Budget transfers",
+    "es": "Transferencias presupuestarias",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  },
+  {
+    "id": "2023-4",
+    "proposition": "D",
+    "section": "6.03–6.05.1",
+    "en": "Long-term financial planning",
+    "es": "Planificación financiera a largo plazo",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  },
+  {
+    "id": "2023-5",
+    "proposition": "E",
+    "section": "Article X",
+    "en": "Utility franchise regulation",
+    "es": "Regulación de franquicias de servicios públicos",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  },
+  {
+    "id": "2023-6",
+    "proposition": "C",
+    "section": "5.01",
+    "en": "Contract review",
+    "es": "Revisión de contratos",
+    "status": "research_lead",
+    "source": "archive/2023-33.pdf",
+    "missing": [
+      "certified election record",
+      "authenticated before and after text",
+      "applicable state law review"
+    ]
+  }
+]
