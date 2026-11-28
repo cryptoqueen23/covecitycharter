@@ -11,7 +11,11 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "recall elections voting",
+    "keywords_es": "revocación elecciones voto",
+    "question_en": "How can residents enforce a recall procedure?",
+    "question_es": "¿Cómo pueden los residentes exigir el procedimiento de revocación?"
   },
   {
     "id": "2023-2",
@@ -25,7 +29,11 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "taxes budget spending money water bills",
+    "keywords_es": "impuestos presupuesto gastos dinero agua",
+    "question_en": "What public oversight applies when the city changes its budget?",
+    "question_es": "¿Qué supervisión pública corresponde cuando cambia el presupuesto?"
   },
   {
     "id": "2023-3",
@@ -39,7 +47,11 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "taxes transfers spending",
+    "keywords_es": "impuestos transferencias gastos",
+    "question_en": "What rules govern moving money between budget accounts?",
+    "question_es": "¿Qué reglas rigen las transferencias presupuestarias?"
   },
   {
     "id": "2023-4",
@@ -53,7 +65,11 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "roads infrastructure taxes planning",
+    "keywords_es": "calles infraestructura impuestos planificación",
+    "question_en": "What long-term planning requirements apply?",
+    "question_es": "¿Qué requisitos de planificación a largo plazo corresponden?"
   },
   {
     "id": "2023-5",
@@ -67,7 +83,11 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "water bills utilities franchises rates",
+    "keywords_es": "agua facturas servicios tarifas franquicias",
+    "question_en": "What oversight applies to utility franchises and rates?",
+    "question_es": "¿Qué supervisión corresponde a las franquicias y tarifas?"
   },
   {
     "id": "2023-6",
@@ -81,6 +101,10 @@
       "certified election record",
       "authenticated before and after text",
       "applicable state law review"
-    ]
+    ],
+    "keywords_en": "contracts spending procurement",
+    "keywords_es": "contratos gastos compras",
+    "question_en": "What legal review is required for city contracts?",
+    "question_es": "¿Qué revisión legal requieren los contratos municipales?"
   }
 ]
