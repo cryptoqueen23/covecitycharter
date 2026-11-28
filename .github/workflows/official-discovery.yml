@@ -1,6 +1,12 @@
 name: Official document discovery
 on:
   workflow_dispatch:
+  push:
+    branches: ['development/evidence-foundation']
+    paths:
+      - 'scripts/discover_official.py'
+      - 'scripts/test_discovery.py'
+      - '.github/workflows/official-discovery.yml'
 permissions:
   contents: read
 jobs:
