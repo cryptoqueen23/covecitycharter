@@ -1,0 +1,19 @@
+name: Official document discovery
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p 'test_discovery.py'
+      - run: python3 scripts/discover_official.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-candidates
+          path: archive/official/
+          retention-days: 30
