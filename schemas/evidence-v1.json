@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence record v1",
+  "type": "object",
+  "required": [
+    "id",
+    "source_url",
+    "retrieved_at",
+    "sha256",
+    "size_bytes",
+    "path",
+    "verification_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "final_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "path": {
+      "type": "string"
+    },
+    "document_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "document_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "adoption_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "candidate",
+        "official_source_unreviewed",
+        "executed_verified",
+        "certified_verified",
+        "incomplete",
+        "conflicting"
+      ]
+    },
+    "attachment_status": {
+      "enum": [
+        "unknown",
+        "complete",
+        "incomplete",
+        "not_applicable"
+      ]
+    }
+  }
+}
