@@ -1,0 +1,20 @@
+name: Charter source monitoring
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * *'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture public sources
+        run: python3 scripts/monitor.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: charter-captures
+          path: captures/
+          retention-days: 90
