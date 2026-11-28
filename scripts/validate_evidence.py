@@ -17,6 +17,12 @@ def validate():
         p=(ROOT/item['path']).resolve()
         assert p.is_relative_to(ROOT/'archive/wayback'), 'Invalid evidence path'
         assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],p
+    links=json.loads((ROOT/'data/evidence-links.json').read_text())
+    for d in links['documents']:
+        p=(ROOT/d['path']).resolve()
+        assert p.is_relative_to(ROOT/'archive')
+        assert hashlib.sha256(p.read_bytes()).hexdigest()==d['sha256'],p
+        assert all(r in rows for r in d['index_matches'])
     print('Registry:',len(rows),'distinct:',len({r['ordinance'] for r in rows}))
     print('Codification:',dict(Counter(r['codification'] for r in rows)))
     print('Capture records checked:',len(state['captures']))

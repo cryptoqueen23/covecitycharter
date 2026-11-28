@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "cc-ord-2023-33-election-order",
+      "type": "ordinance",
+      "number": "2023-33",
+      "title_en": "Election order for November 7, 2023",
+      "title_es": "Orden de elección del 7 de noviembre de 2023",
+      "adoption_date": "2023-08-15",
+      "path": "archive/2023-33.pdf",
+      "sha256": "860b02ed25b9e6ff844def7b0936c87bf1e4b65eee872efa4f07e34912b66ac6",
+      "source_url": "https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF",
+      "status": "user_supplied_review_pending",
+      "index_matches": [
+        {
+          "ordinance": "2023-33",
+          "adoption_as_printed": "8-15-23",
+          "codification": "Included",
+          "supplement": "76",
+          "pdf_page": 39
+        }
+      ]
+    }
+  ],
+  "note": "Number match is not authentication; resolutions are separate."
+}
