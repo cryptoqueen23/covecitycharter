@@ -1,0 +1,6 @@
+# Cove City Charter
+Static bilingual starter archive. Run `python -m http.server 8000` in this directory. Open http://localhost:8000. Deploy to GitHub Pages from the default branch root, or Vercel as a static site (no build command).
+
+The timeline dates are research leads from prior research, not certified records. The included PDF is a user-supplied election order, not proof of adoption. Add authenticated editions to data/archive.json, with sections keyed by section number and verbatim text values. Set status to verified-complete only after reviewing the entire edition. An empty section string can represent a documented repeal; a missing key means unknown. Comparison currently displays whole changed sections, not word-level redlines.
+
+The optional daily workflow captures raw public responses as temporary GitHub artifacts (90 days), not a permanent archive. Download and review captures before committing them. Municode may return a JavaScript shell or block automated access; a successful HTTP response is not proof of Charter content. Historical retrieval, permanent backups, notifications, and legal review automation are not implemented. Never bypass access restrictions. Review source permissions and storage limits before enabling monitoring.

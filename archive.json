@@ -1,0 +1,84 @@
+{
+  "versions": [
+    {
+      "date": "1979-01-20",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "1983-04-05",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "1988-05-07",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "1997-05-03",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2001-05-05",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2003-05-03",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2008-05-10",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2010-05-08",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2012-11-06",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2014-11-04",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2016-11-08",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2018-11-06",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2021-11-02",
+      "status": "missing",
+      "sections": {}
+    },
+    {
+      "date": "2023-11-07",
+      "status": "missing",
+      "sections": {}
+    }
+  ],
+  "documents": [
+    {
+      "title": "Ordinance 2023-33 \u2014 election order",
+      "date": "2023-08-15",
+      "path": "archive/2023-33.pdf",
+      "sha256": "860b02ed25b9e6ff844def7b0936c87bf1e4b65eee872efa4f07e34912b66ac6",
+      "status": "proposal",
+      "source": "User-supplied scan; election results not included"
+    }
+  ]
+}
