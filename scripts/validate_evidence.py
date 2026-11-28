@@ -9,7 +9,7 @@ def validate():
     assert len(rows)==len(csvrows), 'CSV/JSON count mismatch'
     for a,b in zip(rows,csvrows):
         assert {k:str(v) for k,v in a.items()}==b, 'CSV/JSON mismatch'
-        assert re.fullmatch(r'\d{4}-\d+',a['ordinance']), a
+        assert re.fullmatch(r'\d{4}-\d+(?:\(Res\.\))?',a['ordinance']), a
         assert a['codification'] in ('Included','Omitted'),a
         assert 1<=a['pdf_page']<=45,a
     state=json.loads((ROOT/'archive/wayback/index.json').read_text())
