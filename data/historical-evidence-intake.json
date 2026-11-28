@@ -1,0 +1,50 @@
+[
+  {
+    "number": "2019-49",
+    "adoption_as_printed": "2019-09-03",
+    "sha256": "d334e9546078ee520cd7c69063d0fce214d5b30ab3742209c27abb7a1d4c7386",
+    "pages": 4,
+    "case": "CC-014",
+    "finding": "Historical Position 7 election order states majority and runoff requirements, pp. 1–2. Withdrawal exception not addressed.",
+    "missing": [
+      "Exhibits A and B",
+      "2019 canvass",
+      "2026 applicable law and election records"
+    ],
+    "provenance": "user-uploaded signed scan",
+    "verification_status": "reviewed_scan_not_independently_authenticated",
+    "binary_archive_status": "pending"
+  },
+  {
+    "number": "2019-6",
+    "adoption_as_printed": "2019-01-15",
+    "sha256": "e2ba645dce7ee9e349953d9b3a861bbdec61206737b9841bba9c651a12c8e5f8",
+    "pages": 13,
+    "case": "CC-014",
+    "finding": "Mayoral election order states majority requirement, pp. 1–2; contract assigns runoff responsibilities, PDF p. 10.",
+    "missing": [
+      "Election canvass",
+      "2026 election services contract"
+    ],
+    "provenance": "user-uploaded signed scan",
+    "verification_status": "reviewed_scan_not_independently_authenticated",
+    "binary_archive_status": "pending"
+  },
+  {
+    "number": "2016-26",
+    "adoption_as_printed": "2015-10-06",
+    "sha256": "d0ddb4d2402a9fefcf56468e677c5bcea8afd997cb385219454d6fe19bb8141b",
+    "pages": 4,
+    "case": "document-date-discrepancy",
+    "finding": "Printed adoption date on p. 2 precedes TxDOT request dated 2016-02-10 on p. 4. Actual adoption and effective dates unverified.",
+    "missing": [
+      "Certified ordinance",
+      "Council minutes",
+      "Publication record",
+      "Engineering study"
+    ],
+    "provenance": "user-uploaded signed scan",
+    "verification_status": "reviewed_scan_not_independently_authenticated",
+    "binary_archive_status": "pending"
+  }
+]
