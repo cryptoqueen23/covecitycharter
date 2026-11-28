@@ -1,1 +1,215 @@
-{"captures":{},"errors":[]}
+{
+  "candidate_urls": 28,
+  "captures": {
+    "20200402104311-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/33323d0b1c0f8d817f97f9b2073f62cfdeed71266f997241b9de0bf6841a992b.bin",
+      "replay": "https://web.archive.org/web/20200402104311id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "33323d0b1c0f8d817f97f9b2073f62cfdeed71266f997241b9de0bf6841a992b",
+      "status": "unreviewed candidate",
+      "timestamp": "20200402104311"
+    },
+    "20201018112228-307bef201eaa0473": {
+      "content_type": "application/pdf",
+      "original": "https://www.copperascovetx.gov/files/pio/press_releases/04-20/Charter%20Review%20Committee%2004222020.pdf",
+      "path": "archive/wayback/f6baf656e1ab86128f0fe1f306d47f856ee6692b2f6d9acf811634abfd41f19b.pdf",
+      "replay": "https://web.archive.org/web/20201018112228id_/https://www.copperascovetx.gov/files/pio/press_releases/04-20/Charter%20Review%20Committee%2004222020.pdf",
+      "sha256": "f6baf656e1ab86128f0fe1f306d47f856ee6692b2f6d9acf811634abfd41f19b",
+      "status": "unreviewed candidate",
+      "timestamp": "20201018112228"
+    },
+    "20210115151446-1ee259fe5eedb3ff": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "path": "archive/wayback/e565b62c127ace6c2a563dfb7cdc8441e9bcbb698d5bf69ca4093fa1e66532a4.bin",
+      "replay": "https://web.archive.org/web/20210115151446id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "sha256": "e565b62c127ace6c2a563dfb7cdc8441e9bcbb698d5bf69ca4093fa1e66532a4",
+      "status": "unreviewed candidate",
+      "timestamp": "20210115151446"
+    },
+    "20210126224832-70ad302f2f5aee4d": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO",
+      "path": "archive/wayback/e565b62c127ace6c2a563dfb7cdc8441e9bcbb698d5bf69ca4093fa1e66532a4.bin",
+      "replay": "https://web.archive.org/web/20210126224832id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO",
+      "sha256": "e565b62c127ace6c2a563dfb7cdc8441e9bcbb698d5bf69ca4093fa1e66532a4",
+      "status": "unreviewed candidate",
+      "timestamp": "20210126224832"
+    },
+    "20210425112305-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/a3bd9f77bb3c4ad4e07ade47c25f78c4eb468f27a69b551ed0b5afc65dbc6207.bin",
+      "replay": "https://web.archive.org/web/20210425112305id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "a3bd9f77bb3c4ad4e07ade47c25f78c4eb468f27a69b551ed0b5afc65dbc6207",
+      "status": "unreviewed candidate",
+      "timestamp": "20210425112305"
+    },
+    "20210525174324-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/8c73232447de06d8798fc75c378c50a2813550c14d0cb922835fd2cea0d5b39c.bin",
+      "replay": "https://web.archive.org/web/20210525174324id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "8c73232447de06d8798fc75c378c50a2813550c14d0cb922835fd2cea0d5b39c",
+      "status": "unreviewed candidate",
+      "timestamp": "20210525174324"
+    },
+    "20211128230259-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/c49033414f1cbccf8dcb7c1ac942911f1c011d5febf78570f9eb5f07d12d5676.bin",
+      "replay": "https://web.archive.org/web/20211128230259id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "c49033414f1cbccf8dcb7c1ac942911f1c011d5febf78570f9eb5f07d12d5676",
+      "status": "unreviewed candidate",
+      "timestamp": "20211128230259"
+    },
+    "20220507174042-1ee259fe5eedb3ff": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "path": "archive/wayback/7710151bf065a5eea36357e78e1d1d5515f24e16f34ac7ae01875da20bdcbe13.bin",
+      "replay": "https://web.archive.org/web/20220507174042id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "sha256": "7710151bf065a5eea36357e78e1d1d5515f24e16f34ac7ae01875da20bdcbe13",
+      "status": "unreviewed candidate",
+      "timestamp": "20220507174042"
+    },
+    "20220507174307-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/7710151bf065a5eea36357e78e1d1d5515f24e16f34ac7ae01875da20bdcbe13.bin",
+      "replay": "https://web.archive.org/web/20220507174307id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "7710151bf065a5eea36357e78e1d1d5515f24e16f34ac7ae01875da20bdcbe13",
+      "status": "unreviewed candidate",
+      "timestamp": "20220507174307"
+    },
+    "20220901124844-1ee259fe5eedb3ff": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "path": "archive/wayback/36ce4263b6dd3646f2f65738ab24ba6430fc1abbb714d38d15340a3a8a3a32cb.bin",
+      "replay": "https://web.archive.org/web/20220901124844id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "sha256": "36ce4263b6dd3646f2f65738ab24ba6430fc1abbb714d38d15340a3a8a3a32cb",
+      "status": "unreviewed candidate",
+      "timestamp": "20220901124844"
+    }
+  },
+  "errors": [
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH12OCLITARE_ARTIIIPEITVE"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH12OCLITARE_ARTIINGE_S12-4GASA"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH13OFMIPR_ARTIIILEINOB_S13-46ENREOPSE"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH16.5STBASIRE"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH17STSIPUGR"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-28HOOC"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-29ACBU"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIICICO_DIV2RUMEORBU_SDIIIORBU_S2-57.3CIFOPUCO"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTIXLI_S3-66HE"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTVIRACO_S3-48RAVA"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC"
+    },
+    {
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE"
+    },
+    {
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-8SAESIN"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20200505234018"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20200505234018"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20201016212804"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20201016212804"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "timestamp": "20201018064311"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO",
+      "timestamp": "20201018071842"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20211128230259"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "http://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20220120125645"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "http://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20220120125645"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20220507174307"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "timestamp": "20220704145627"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL",
+      "timestamp": "20221019082346"
+    }
+  ],
+  "last_attempt": "2026-11-28T22:30:16.418850+00:00",
+  "pending_candidates": 23
+}
