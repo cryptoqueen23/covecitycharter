@@ -1,0 +1,58 @@
+[
+  {
+    "final_url": "https://www.copperascovetx.gov/DocumentCenter/View/158/Fee-Schedule-PDF",
+    "number_candidates": [],
+    "path": "archive/official/9bd75526359cdf08410a1a20e81441abb935e029bbe47da2901b6cc0e2bf12d9.pdf",
+    "retrieved_at": "2026-11-28T23:30:03.671716+00:00",
+    "sha256": "9bd75526359cdf08410a1a20e81441abb935e029bbe47da2901b6cc0e2bf12d9",
+    "size_bytes": 859023,
+    "source_url": "https://www.copperascovetx.gov/DocumentCenter/View/158/Fee-Schedule-PDF",
+    "verification_status": "official_source_unreviewed",
+    "index_matches": [],
+    "match_status": "candidate_only"
+  },
+  {
+    "final_url": "https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF",
+    "number_candidates": [
+      "2023-33"
+    ],
+    "path": "archive/official/860b02ed25b9e6ff844def7b0936c87bf1e4b65eee872efa4f07e34912b66ac6.pdf",
+    "retrieved_at": "2026-11-28T23:30:01.427779+00:00",
+    "sha256": "860b02ed25b9e6ff844def7b0936c87bf1e4b65eee872efa4f07e34912b66ac6",
+    "size_bytes": 815489,
+    "source_url": "https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF",
+    "verification_status": "official_source_unreviewed",
+    "index_matches": [
+      {
+        "ordinance": "2023-33",
+        "adoption_as_printed": "8-15-23",
+        "codification": "Included",
+        "supplement": "76",
+        "pdf_page": 39
+      }
+    ],
+    "match_status": "candidate_only"
+  },
+  {
+    "final_url": "https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF",
+    "number_candidates": [
+      "2015-01"
+    ],
+    "path": "archive/official/f6d74f6f28cc36f197f5807f5dde603ea498f4752cbdc1adfec016a1039e3d8d.pdf",
+    "retrieved_at": "2026-11-28T23:29:56.759891+00:00",
+    "sha256": "f6d74f6f28cc36f197f5807f5dde603ea498f4752cbdc1adfec016a1039e3d8d",
+    "size_bytes": 162825,
+    "source_url": "https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF",
+    "verification_status": "official_source_unreviewed",
+    "index_matches": [
+      {
+        "ordinance": "2015-01",
+        "adoption_as_printed": "1- 6-15",
+        "codification": "Included",
+        "supplement": "53",
+        "pdf_page": 14
+      }
+    ],
+    "match_status": "candidate_only"
+  }
+]
