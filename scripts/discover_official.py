@@ -5,7 +5,7 @@ from datetime import datetime,timezone
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'archive'/'official'
 HOSTS={'www.copperascovetx.gov','copperascovetx.gov'}
-SEEDS=['https://www.copperascovetx.gov/DocumentCenter','https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF']
+SEEDS=['https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF','https://www.copperascovetx.gov/DocumentCenter','https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF']
 def allowed(url):
     p=urllib.parse.urlsplit(url)
     return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and p.port in (None,443)
@@ -41,6 +41,12 @@ def main():
     p=OUT/'index.json'
     state=json.loads(p.read_text()) if p.exists() else {'pending':SEEDS.copy(),'visited':[],'documents':{}}
     state['errors']=[]; started=time.monotonic()
+    for url in SEEDS:
+        if url not in state['visited'] and url not in state['pending']: state['pending'].append(url)
+    # Revisit discovery pages on each run; retain downloaded PDFs by hash.
+    for url in list(state['visited']):
+        if url not in state['documents'] and url not in state['pending']: state['pending'].append(url)
+    state['visited']=[u for u in state['visited'] if u in state['documents']]
     for _ in range(30):
         if not state['pending'] or time.monotonic()-started>600: break
         url=state['pending'].pop(0)
@@ -50,7 +56,9 @@ def main():
                 sha=hashlib.sha256(raw).hexdigest()
                 # Keep raw candidates in workflow artifacts, not the public site.
                 path=OUT/(sha+'.pdf')
-                if not path.exists(): path.write_bytes(raw)
+                if not path.exists():
+                    if sum(p.stat().st_size for p in OUT.glob('*.pdf'))+len(raw)>100_000_000: raise ValueError('Archive storage cap reached; review required')
+                    path.write_bytes(raw)
                 state['documents'][url]={'source_url':url,'final_url':final,'sha256':sha,'size_bytes':len(raw),'retrieved_at':datetime.now(timezone.utc).isoformat(),'path':str(path.relative_to(ROOT)),'number_candidates':number_candidates(url+' '+final),'verification_status':'official_source_unreviewed'}
             elif mime=='text/html':
                 parser=Links();parser.feed(raw.decode('utf-8',errors='replace'))
@@ -58,7 +66,7 @@ def main():
                     u=urllib.parse.urldefrag(urllib.parse.urljoin(final,link))[0]
                     if allowed(u) and '/documentcenter' in u.lower() and u not in state['visited'] and u not in state['pending'] and u!=url and len(state['pending'])<5000: state['pending'].append(u)
             else: raise ValueError('Unexpected response type')
-            state['visited'].append(url)
+            if url not in state['visited']: state['visited'].append(url)
         except Exception as e:
             state['errors'].append({'url':url,'error':str(e)})
             state['pending'].append(url)

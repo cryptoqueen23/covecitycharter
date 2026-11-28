@@ -1,6 +1,8 @@
 name: Official document discovery
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '41 12 * * *'
   push:
     branches: ['development/evidence-foundation']
     paths:
@@ -8,7 +10,10 @@ on:
       - 'scripts/test_discovery.py'
       - '.github/workflows/official-discovery.yml'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: official-discovery-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   discover:
     runs-on: ubuntu-latest
@@ -17,6 +22,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s scripts -p 'test_discovery.py'
       - run: python3 scripts/discover_official.py
+      - name: Preserve recovery checkpoint
+        if: always() && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/development/evidence-foundation')
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -d archive/official ]; then
+            git add archive/official
+            if ! git diff --cached --quiet; then
+              git commit -m 'Preserve official document candidates'
+              git pull --rebase origin "$GITHUB_REF_NAME"
+              git push origin HEAD:"$GITHUB_REF_NAME"
+            fi
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
