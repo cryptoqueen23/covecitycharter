@@ -14,3 +14,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/validate_evidence.py
+
+      - run: node charter-dna.test.js
