@@ -7,41 +7,80 @@
       "letter": "A",
       "authorized_wording": null,
       "actual_ballot": null,
-      "certified_results": null,
+      "certified_results": {
+        "for": 960,
+        "against": 1393,
+        "passed": false
+      },
       "effective_text": null,
-      "review": "pending"
+      "review": "pending",
+      "canvass_wording": "Shall City Charter of the City of Copperas Cove be amended by revising the compensation for serving as Mayor from $50.00 to $100.00 dollars per meeting and for serving as Council Members from $25.00 to $75.00 per meeting?",
+      "wording_page": 1
     },
     {
       "letter": "B",
       "authorized_wording": null,
       "actual_ballot": null,
-      "certified_results": null,
+      "certified_results": {
+        "for": 1849,
+        "against": 443,
+        "passed": true
+      },
       "effective_text": null,
-      "review": "pending"
+      "review": "pending",
+      "canvass_wording": "Shall the City Charter of the City of Copperas Cove be amended by striking all provisions which are inconsistent with State law?",
+      "wording_page": 1
     },
     {
       "letter": "C",
       "authorized_wording": null,
       "actual_ballot": null,
-      "certified_results": null,
+      "certified_results": {
+        "for": 2171,
+        "against": 154,
+        "passed": true
+      },
       "effective_text": null,
-      "review": "pending"
+      "review": "pending",
+      "canvass_wording": "Shall the City Charter of the City of Copperas Cove be amended to require the city attorney to review all contracts as to form prior to their approval and execution?",
+      "wording_page": 1
     },
     {
       "letter": "D",
       "authorized_wording": null,
       "actual_ballot": null,
-      "certified_results": null,
+      "certified_results": {
+        "for": 1953,
+        "against": 330,
+        "passed": true
+      },
       "effective_text": null,
-      "review": "pending"
+      "review": "pending",
+      "canvass_wording": "Shall the City Charter of the City of Copperas Cove be amended to require the City’s operating budget be amended as provided for in state law and the rules and policies adopted by City Council?",
+      "wording_page": 2
     },
     {
       "letter": "E",
       "authorized_wording": null,
       "actual_ballot": null,
-      "certified_results": null,
+      "certified_results": {
+        "for": 2048,
+        "against": 248,
+        "passed": true
+      },
       "effective_text": null,
-      "review": "pending"
+      "review": "pending",
+      "canvass_wording": "Shall Article 10 of the City Charter of the City of Copperas Cove, related to public utility franchises, be amended to be consistent with the state law?",
+      "wording_page": 2
     }
-  ]
+  ],
+  "canvass": {
+    "resolution": "2023-34",
+    "adopted": "2023-11-16",
+    "source": "https://www.copperascovetx.gov/DocumentCenter/View/822/2023-34-Canvassing-the-Returns-and-Declaring-the-Results-of-the-Special-Election-Held-on-November-7-2023-PDF",
+    "uploaded_sha256": "71e061a6fe39fb1da21d81531d14b25d014d12d5991c24055fc68d5b9f57d8e9",
+    "status": "signed_scan_reviewed",
+    "results_page": 2,
+    "declaration_page": 3
+  }
 }
