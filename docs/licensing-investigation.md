@@ -1,0 +1,3 @@
+# CC-009
+
+HB 2127 covers Agriculture, Business & Commerce, Finance, Insurance, Labor, Natural Resources, Occupations and Property Codes, subject to statutory authorization and exceptions. LG 51.002 provides a consistency rule. HSC 342 expressly authorizes certain sanitation regulation. Distinguish licensing from premises permits and city limits from ETJ. The 2025 appellate dismissal was jurisdictional; later history remains unverified. Chapter 102A remedies require case-specific review including pre-suit notice and litigation risk. No specific conflict established, no original archival bytes added.
