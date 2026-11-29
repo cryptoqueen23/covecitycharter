@@ -2,8 +2,8 @@
   "id": "CC-001",
   "municipality": "copperas-cove",
   "topic": "Juvenile curfew",
-  "status": "resolved",
-  "scope": "express municipal repeal only; enforcement unverified",
+  "status": "insufficient-evidence",
+  "scope": "State curfew prohibition documented; municipal repeal ordinance identifier requires reconciliation with 2023 canvass record. Enforcement unverified.",
   "sources": [
     {
       "citation": "Ordinance 2023-34, section 1",
@@ -24,12 +24,13 @@
   "missing": [
     "Signed ordinance effective date and full pages",
     "Current codification",
-    "Post-2023 enforcement records"
+    "Post-2023 enforcement records",
+    "Reconcile ordinance 2023-34 identifier with canvass resolution; inspect signed repeal original"
   ],
   "guidance": "If cited, retain citation and seek timely legal advice; request records from city and municipal court as appropriate. No automatic AG complaint.",
   "es": {
     "topic": "Toque de queda de menores",
-    "scope": "Derogación municipal expresa; aplicación no verificada",
+    "scope": "Prohibición estatal documentada; falta verificar el identificador de la ordenanza municipal y su aplicación.",
     "guidance": "Si recibe una citación, consérvela y busque asesoramiento legal oportuno."
   }
 }

@@ -18,3 +18,5 @@ jobs:
       - run: node charter-dna.test.js
 
       - run: node engine/legal-foundation.test.js
+
+      - run: node investigation-browser.test.js
