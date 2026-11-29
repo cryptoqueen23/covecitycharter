@@ -20,3 +20,5 @@ jobs:
       - run: node engine/legal-foundation.test.js
 
       - run: node investigation-browser.test.js
+
+      - run: node legal-library.test.js
