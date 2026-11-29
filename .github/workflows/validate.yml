@@ -24,3 +24,5 @@ jobs:
       - run: node legal-library.test.js
 
       - run: node engine/authority-review.test.js
+
+      - run: node citizen-action.test.js
