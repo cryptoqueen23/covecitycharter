@@ -1,0 +1,87 @@
+{
+  "id": "CC-008",
+  "municipality": "copperas-cove",
+  "topic": "2023 charter amendment reconciliation",
+  "status": "insufficient-evidence",
+  "electionDate": "2023-11-07",
+  "sources": [
+    {
+      "citation": "Election order 2023-33 section 3 p.7",
+      "url": "https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF"
+    },
+    {
+      "citation": "Coryell official precinct returns p.123",
+      "url": "https://coryellcountytax.com/wp-content/uploads/2023/11/final-official-precinct-results-11-07-2023.pdf"
+    },
+    {
+      "citation": "Current Charter article III section 3.18 editor note",
+      "url": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTIIIELINRERE_S3.18RE"
+    },
+    {
+      "citation": "SOS advisory 2023-18",
+      "url": "https://www.sos.texas.gov/elections/laws/advisory2023-18-revised.shtml"
+    }
+  ],
+  "propositions": [
+    {
+      "id": "A",
+      "summary": "Mayor and council compensation increases",
+      "precinct412": {
+        "for": 109,
+        "against": 162
+      },
+      "citywideCertifiedResult": null,
+      "actualBallotVerified": false
+    },
+    {
+      "id": "B",
+      "summary": "Remove provisions inconsistent with state law",
+      "precinct412": {
+        "for": 203,
+        "against": 64
+      },
+      "codificationFinding": "Section 3.18 reserved; editor note attributes repeal to 2023-33 approved November 7",
+      "citywideCertifiedResult": null,
+      "actualBallotVerified": false
+    },
+    {
+      "id": "C",
+      "summary": "Attorney review of contracts as to form",
+      "precinct412": {
+        "for": 246,
+        "against": 24
+      },
+      "citywideCertifiedResult": null,
+      "actualBallotVerified": false
+    },
+    {
+      "id": "D",
+      "summary": "Budget amendments under state law and council rules",
+      "precinct412": {
+        "for": 219,
+        "against": 45
+      },
+      "citywideCertifiedResult": null,
+      "actualBallotVerified": false
+    },
+    {
+      "id": "E",
+      "summary": null,
+      "precinct412": null,
+      "citywideCertifiedResult": null,
+      "actualBallotVerified": false
+    }
+  ],
+  "missing": [
+    "Actual ballot",
+    "Signed municipal canvass covering all counties",
+    "Full proposition E text reconciliation",
+    "Complete pre/post charter editions",
+    "Legal basis for each deletion under proposition B"
+  ],
+  "guidance": "Request signed canvass and ballot specimens. Do not treat a precinct result as citywide or infer invalidity from broad wording alone.",
+  "es": {
+    "topic": "Enmiendas de 2023",
+    "finding": "La derogación de la sección 3.18 está documentada; falta conciliar los resultados municipales completos."
+  }
+}
