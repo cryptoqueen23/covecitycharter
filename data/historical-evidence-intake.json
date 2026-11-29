@@ -46,5 +46,21 @@
     "provenance": "user-uploaded signed scan",
     "verification_status": "reviewed_scan_not_independently_authenticated",
     "binary_archive_status": "pending"
+  },
+  {
+    "number": "2016-44",
+    "adoption_as_printed": "2016-08-02",
+    "pages": 5,
+    "case": "street-maintenance-tax-authority",
+    "finding": "Signed election order proposes reducing EDC sales tax from 0.5% to 0.375% and adopting 0.125% street maintenance sales tax under Tax Code 327.006; ballot on p. 2, signatures p. 5. Does not establish election outcome.",
+    "missing": [
+      "2016 certified canvass",
+      "Subsequent renewals",
+      "Effective date evidence"
+    ],
+    "provenance": "user-uploaded signed scan",
+    "verification_status": "reviewed_scan_not_independently_authenticated",
+    "binary_archive_status": "pending",
+    "source_url": "https://www.copperascovetx.gov/DocumentCenter/View/645/2016-44-Ordering-Special-Election-PDF"
   }
 ]

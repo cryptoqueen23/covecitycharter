@@ -185,9 +185,9 @@
     ],
     "missing": [
       "Certified adopted text",
-      "Election order and canvass",
       "State filing reference",
-      "Effective date"
+      "Effective date",
+      "Independent authentication of reviewed canvass scan"
     ]
   }
 ]
