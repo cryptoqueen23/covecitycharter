@@ -1,0 +1,27 @@
+{
+  "id": "CC-007",
+  "municipality": "copperas-cove",
+  "topic": "Mandatory official duties",
+  "status": "not-evaluated",
+  "sources": [
+    {
+      "citation": "Charter Article IV",
+      "url": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTIVADSE_S4.05CISE"
+    },
+    {
+      "citation": "City Secretary role",
+      "url": "https://www.copperascovetx.gov/178/City-Secretary"
+    }
+  ],
+  "dutiesFile": "municipalities/copperas-cove/duties/register.json",
+  "missing": [
+    "Signed charter and amendment history",
+    "Actual compliance records",
+    "Separate mayor, attorney, finance and board duty review"
+  ],
+  "guidance": "Request existing records narrowly; absence from a public website alone does not prove breach. Verify applicable remedy, standing and deadlines with counsel.",
+  "es": {
+    "topic": "Deberes obligatorios de funcionarios",
+    "finding": "Se identificaron obligaciones de la carta municipal; su cumplimiento no ha sido evaluado."
+  }
+}
