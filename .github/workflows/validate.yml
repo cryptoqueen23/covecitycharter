@@ -16,3 +16,5 @@ jobs:
       - run: python scripts/validate_evidence.py
 
       - run: node charter-dna.test.js
+
+      - run: node engine/legal-foundation.test.js

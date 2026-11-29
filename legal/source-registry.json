@@ -1,0 +1,90 @@
+[
+  {
+    "id": "us-constitution",
+    "jurisdiction": "federal",
+    "type": "constitution",
+    "url": "https://constitution.congress.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "usc",
+    "jurisdiction": "federal",
+    "type": "statutes",
+    "url": "https://uscode.house.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "govinfo",
+    "jurisdiction": "federal",
+    "type": "public-laws",
+    "url": "https://www.govinfo.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "ecfr",
+    "jurisdiction": "federal",
+    "type": "regulations",
+    "url": "https://www.ecfr.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "scotus",
+    "jurisdiction": "federal",
+    "type": "judicial",
+    "url": "https://www.supremecourt.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-statutes",
+    "jurisdiction": "texas",
+    "type": "constitution-and-codes",
+    "url": "https://statutes.capitol.texas.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-legislature",
+    "jurisdiction": "texas",
+    "type": "session-laws",
+    "url": "https://capitol.texas.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-courts",
+    "jurisdiction": "texas",
+    "type": "judicial",
+    "url": "https://www.txcourts.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-ag",
+    "jurisdiction": "texas",
+    "type": "attorney-general",
+    "url": "https://www.texasattorneygeneral.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-sos",
+    "jurisdiction": "texas",
+    "type": "elections",
+    "url": "https://www.sos.state.tx.us/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  },
+  {
+    "id": "tx-archives",
+    "jurisdiction": "texas",
+    "type": "archives",
+    "url": "https://www.tsl.texas.gov/",
+    "coverage": "directory-only",
+    "lastRetrieved": null
+  }
+]
