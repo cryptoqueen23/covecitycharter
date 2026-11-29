@@ -54,5 +54,24 @@
     "effectiveTo": null,
     "fullText": null,
     "sha256": null
+  },
+  {
+    "id": "TX-BCCA-2016",
+    "title": "BCCA Appeal Group v. City of Houston, 496 S.W.3d 1 (Tex. 2016)",
+    "es": "BCCA contra Houston (2016)",
+    "type": "judicial",
+    "jurisdiction": "texas",
+    "url": "https://www.txcourts.gov/media/1364029/130768.pdf",
+    "summary": "Home-rule preemption requires sufficiently clear legislative intent; evaluate statutory text and reasonable reconciliation.",
+    "summaryEs": "La preeminencia estatal requiere intención legislativa clara; evaluar el texto y la compatibilidad.",
+    "coverage": "source-reviewed-summary",
+    "observedDate": "2026-11-28",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "fullText": null,
+    "sha256": null,
+    "cases": [
+      "CC-009"
+    ]
   }
 ]

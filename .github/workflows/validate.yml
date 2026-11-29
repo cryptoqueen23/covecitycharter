@@ -22,3 +22,5 @@ jobs:
       - run: node investigation-browser.test.js
 
       - run: node legal-library.test.js
+
+      - run: node engine/authority-review.test.js
