@@ -1,0 +1,28 @@
+name: Open Legal Codes Discovery
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run discovery
+        run: python scripts/probe_open_legal_codes.py --output discovery.json
+      - name: Report status without publishing provider content
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          records = json.loads(Path("discovery.json").read_text())
+          for r in records:
+              print(r["city"], r["status"], r.get("http_status", "unknown"))
+          PY
+      - name: Remove temporary provider responses
+        if: always()
+        run: rm -f discovery.json
