@@ -1,5 +1,7 @@
 name: Provider diagnostics
 on:
+  pull_request:
+    branches: [development/evidence-foundation]
   push:
     branches: [development/provider-diagnostics]
 permissions:
