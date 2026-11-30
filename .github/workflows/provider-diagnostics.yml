@@ -1,0 +1,36 @@
+name: Provider diagnostics
+on:
+  push:
+    branches: [development/provider-diagnostics]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe provider
+        run: python3 scripts/probe_open_legal_codes.py --output discovery.json
+      - name: Print diagnostic metadata only
+        run: |
+          python3 - <<'PY'
+          import json
+          for r in json.load(open("discovery.json")):
+              d = r.get("response")
+              print(json.dumps({k:r.get(k) for k in ("city","status","http_status","sha256","error")}))
+              if isinstance(d,dict):
+                  print("Response keys:", list(d))
+                  data = d.get("data")
+                  if isinstance(data,dict):
+                      print("Data keys:", list(data))
+                      print("Identity:", {k:data[k] for k in ("id","name","city","state","jurisdiction") if k in data and isinstance(data[k],str)})
+                  elif isinstance(data,list):
+                      print("Data count:",len(data))
+                      for item in data[:5]:
+                          if isinstance(item,dict):
+                              print("Identity:",{k:item[k] for k in ("id","name","city","state","jurisdiction") if k in item and isinstance(item[k],str)})
+          PY
+      - name: Clean up
+        if: always()
+        run: rm -f discovery.json
