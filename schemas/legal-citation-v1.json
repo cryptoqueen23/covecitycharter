@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "jurisdiction",
+    "citation",
+    "sourceUrl",
+    "effectiveDate",
+    "retrievedAt",
+    "verificationStatus"
+  ],
+  "properties": {
+    "jurisdiction": {
+      "enum": [
+        "federal",
+        "texas",
+        "municipal"
+      ]
+    },
+    "municipality": {
+      "enum": [
+        "copperas-cove",
+        "gatesville",
+        "killeen"
+      ]
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "effectiveDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "repealDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "retrievedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "contentHash": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "verificationStatus": {
+      "enum": [
+        "unverified",
+        "official-source",
+        "authenticated"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "jurisdiction": {
+            "const": "municipal"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "municipality"
+        ]
+      }
+    }
+  ]
+}

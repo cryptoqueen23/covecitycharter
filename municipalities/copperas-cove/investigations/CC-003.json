@@ -1,0 +1,47 @@
+{
+  "municipality": "copperas-cove",
+  "status": "insufficient-evidence",
+  "sources": [
+    {
+      "citation": "Ordinance 2026-4, council packet",
+      "url": "https://public.destinyhosted.com/coppedocs/2026/CC/20260120_2301/AGENDApacket__01-20-26_0434_2299.pdf"
+    },
+    {
+      "citation": "Ordinance 2026-9, p.3",
+      "url": "https://public.destinyhosted.com/coppedocs/2026/CC/20260303_2319/13305_Ordinance_No._2026-9.pdf"
+    },
+    {
+      "citation": "Texas HSC 823.004",
+      "url": "https://statutes.capitol.texas.gov/Docs/HS/pdf/HS.823.pdf"
+    },
+    {
+      "citation": "Texas HSC 821.002, 821.022",
+      "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.821.htm"
+    },
+    {
+      "citation": "Texas HSC 826.033 (secondary text; official verification pending)",
+      "url": "https://codes.findlaw.com/tx/health-and-safety-code/health-safety-sect-826-033/"
+    }
+  ],
+  "missing": [
+    "Signed enacted ordinances and effective dates",
+    "Current codified text",
+    "Fee schedule and actual release policies",
+    "Consent and medical exemption forms",
+    "Relevant controlling case law"
+  ],
+  "guidance": "Request written release conditions and itemized fees promptly; seek legal help if ownership or disposition is at risk. Do not disregard lawful obligations. AG jurisdiction not established.",
+  "id": "CC-003",
+  "topic": "Impoundment and release conditions",
+  "finding": "State law expressly authorizes specified restraint, impoundment and boarding fees; validity of additional release conditions remains unresolved.",
+  "questions": [
+    "Notice and opportunity to contest",
+    "Fee authority",
+    "Holding periods and disposition",
+    "Distinguish ordinary impoundment from cruelty seizure"
+  ],
+  "es": {
+    "topic": "Retención y devolución de animales",
+    "finding": "La ley estatal autoriza ciertas retenciones y tarifas; las condiciones adicionales requieren revisión."
+  }
+}

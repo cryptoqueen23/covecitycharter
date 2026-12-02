@@ -1,0 +1,193 @@
+[
+  {
+    "date": "1979-01-20",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/412"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "1983-04-05",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/412"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "1988-05-07",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/412"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "1997-05-03",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/412"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2001-05-05",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/412"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2003-05-03",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408",
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/415"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2008-05-10",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2010-05-08",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2012-11-06",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2014-11-04",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2016-11-08",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2018-11-06",
+    "status": "official-report-corroborated",
+    "sources": [
+      "https://www.copperascovetx.gov/Archive/ViewFile/Item/408"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2021-11-02",
+    "status": "research-lead",
+    "sources": [],
+    "missing": [
+      "Certified adopted text",
+      "Election order and canvass",
+      "State filing reference",
+      "Effective date"
+    ]
+  },
+  {
+    "date": "2023-11-07",
+    "status": "reviewed-canvass-scan",
+    "sources": [
+      "https://www.copperascovetx.gov/DocumentCenter/View/822/2023-34-Canvassing-the-Returns-and-Declaring-the-Results-of-the-Special-Election-Held-on-November-7-2023-PDF"
+    ],
+    "missing": [
+      "Certified adopted text",
+      "State filing reference",
+      "Effective date",
+      "Independent authentication of reviewed canvass scan"
+    ]
+  }
+]

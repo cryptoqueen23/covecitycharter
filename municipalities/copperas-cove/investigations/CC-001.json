@@ -1,0 +1,36 @@
+{
+  "id": "CC-001",
+  "municipality": "copperas-cove",
+  "topic": "Juvenile curfew",
+  "status": "insufficient-evidence",
+  "scope": "State curfew prohibition documented; municipal repeal ordinance identifier requires reconciliation with 2023 canvass record. Enforcement unverified.",
+  "sources": [
+    {
+      "citation": "Ordinance 2023-34, section 1",
+      "url": "https://www.copperascovetx.gov/DocumentCenter/View/318/2023-34-Repealing-Article-1-Section-13-3-Curfew-for-Minors-PDF"
+    },
+    {
+      "citation": "HB 1819 sections 6, 9, 10",
+      "url": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB01819F.htm",
+      "effectiveDate": "2023-09-01"
+    },
+    {
+      "citation": "Texas Local Government Code 370.008 (formerly 370.007)",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.370.htm",
+      "citationEffectiveDate": "2025-09-01"
+    }
+  ],
+  "exception": "Government Code chapter 418 emergency management curfews",
+  "missing": [
+    "Signed ordinance effective date and full pages",
+    "Current codification",
+    "Post-2023 enforcement records",
+    "Reconcile ordinance 2023-34 identifier with canvass resolution; inspect signed repeal original"
+  ],
+  "guidance": "If cited, retain citation and seek timely legal advice; request records from city and municipal court as appropriate. No automatic AG complaint.",
+  "es": {
+    "topic": "Toque de queda de menores",
+    "scope": "Prohibición estatal documentada; falta verificar el identificador de la ordenanza municipal y su aplicación.",
+    "guidance": "Si recibe una citación, consérvela y busque asesoramiento legal oportuno."
+  }
+}
