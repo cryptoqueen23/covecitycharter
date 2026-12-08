@@ -19,6 +19,15 @@
       "status": "unreviewed candidate",
       "timestamp": "20200505234018"
     },
+    "20201016212804-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/5ca97f13f683b8434a4ccd0d6ba18ec6f4c0717bf62c91edff7f93fcbcd82968.bin",
+      "replay": "https://web.archive.org/web/20201016212804id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "5ca97f13f683b8434a4ccd0d6ba18ec6f4c0717bf62c91edff7f93fcbcd82968",
+      "status": "unreviewed candidate",
+      "timestamp": "20201016212804"
+    },
     "20201018034911-54dec00a74e0b531": {
       "content_type": "text/html; charset=utf-8",
       "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIICICO_DIV2RUMEORBU_SDIIIORBU_S2-57.3CIFOPUCO",
@@ -199,6 +208,24 @@
       "status": "unreviewed candidate",
       "timestamp": "20240603231138"
     },
+    "20240603231438-d2b0df718cf965fa": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-25FE",
+      "path": "archive/wayback/e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0.bin",
+      "replay": "https://web.archive.org/web/20240603231438id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-25FE",
+      "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
+      "status": "unreviewed candidate",
+      "timestamp": "20240603231438"
+    },
+    "20240603232114-963cd55f6f3caab5": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-26SWPO",
+      "path": "archive/wayback/e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0.bin",
+      "replay": "https://web.archive.org/web/20240603232114id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-26SWPO",
+      "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
+      "status": "unreviewed candidate",
+      "timestamp": "20240603232114"
+    },
     "20240603234053-0fb4ff95dc110fd0": {
       "content_type": "text/html; charset=utf-8",
       "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-28HOOC",
@@ -252,33 +279,122 @@
       "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
       "status": "unreviewed candidate",
       "timestamp": "20240604024216"
+    },
+    "20240604042408-670dd7d496223078": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE",
+      "path": "archive/wayback/e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0.bin",
+      "replay": "https://web.archive.org/web/20240604042408id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE",
+      "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
+      "status": "unreviewed candidate",
+      "timestamp": "20240604042408"
+    },
+    "20240604080659-66bc5cb889e5d0f5": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTIXLI_S3-66HE",
+      "path": "archive/wayback/e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0.bin",
+      "replay": "https://web.archive.org/web/20240604080659id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTIXLI_S3-66HE",
+      "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
+      "status": "unreviewed candidate",
+      "timestamp": "20240604080659"
+    },
+    "20240604153519-54dec00a74e0b531": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIICICO_DIV2RUMEORBU_SDIIIORBU_S2-57.3CIFOPUCO",
+      "path": "archive/wayback/e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0.bin",
+      "replay": "https://web.archive.org/web/20240604153519id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIICICO_DIV2RUMEORBU_SDIIIORBU_S2-57.3CIFOPUCO",
+      "sha256": "e78c1d16dbea74f4353c6c42ae01761b9312d1f7d63b2a83cdcdb47c9b8976d0",
+      "status": "unreviewed candidate",
+      "timestamp": "20240604153519"
+    },
+    "20240624124249-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/23d840a108a71c9bc9df49884775ff48b56daa6fbbf64bac2a7e2705594025bb.bin",
+      "replay": "https://web.archive.org/web/20240624124249id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "23d840a108a71c9bc9df49884775ff48b56daa6fbbf64bac2a7e2705594025bb",
+      "status": "unreviewed candidate",
+      "timestamp": "20240624124249"
+    },
+    "20250727185400-5ddc73e6818812f9": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL_DIV2DRCOPL",
+      "path": "archive/wayback/54528791be33418d7e0ee1a26716a15454cb0faf65502c064ec507983c155fff.bin",
+      "replay": "https://web.archive.org/web/20250727185400id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL_DIV2DRCOPL",
+      "sha256": "54528791be33418d7e0ee1a26716a15454cb0faf65502c064ec507983c155fff",
+      "status": "unreviewed candidate",
+      "timestamp": "20250727185400"
+    },
+    "20250728052944-81d2e82c57df5f65": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH12OCLITARE_ARTIIIPEITVE",
+      "path": "archive/wayback/54528791be33418d7e0ee1a26716a15454cb0faf65502c064ec507983c155fff.bin",
+      "replay": "https://web.archive.org/web/20250728052944id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH12OCLITARE_ARTIIIPEITVE",
+      "sha256": "54528791be33418d7e0ee1a26716a15454cb0faf65502c064ec507983c155fff",
+      "status": "unreviewed candidate",
+      "timestamp": "20250728052944"
+    },
+    "20250805084621-228f38399e2dad4e": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH16.5STBASIRE",
+      "path": "archive/wayback/5ea15ac58300c380a77254d31506940ea55db7224c16654e34d77bd5defb57a6.bin",
+      "replay": "https://web.archive.org/web/20250805084621id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH16.5STBASIRE",
+      "sha256": "5ea15ac58300c380a77254d31506940ea55db7224c16654e34d77bd5defb57a6",
+      "status": "unreviewed candidate",
+      "timestamp": "20250805084621"
+    },
+    "20250815152838-47230bb20eef83d0": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH13OFMIPR_ARTIIILEINOB_S13-46ENREOPSE",
+      "path": "archive/wayback/5ea15ac58300c380a77254d31506940ea55db7224c16654e34d77bd5defb57a6.bin",
+      "replay": "https://web.archive.org/web/20250815152838id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH13OFMIPR_ARTIIILEINOB_S13-46ENREOPSE",
+      "sha256": "5ea15ac58300c380a77254d31506940ea55db7224c16654e34d77bd5defb57a6",
+      "status": "unreviewed candidate",
+      "timestamp": "20250815152838"
+    },
+    "20260218022545-121c9d0d89541dcc": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "path": "archive/wayback/40a7b5c7b0be995e79e68912451f6ac040a6d0b4bb613e25a66a938a2b0e47fe.bin",
+      "replay": "https://web.archive.org/web/20260218022545id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "sha256": "40a7b5c7b0be995e79e68912451f6ac040a6d0b4bb613e25a66a938a2b0e47fe",
+      "status": "unreviewed candidate",
+      "timestamp": "20260218022545"
+    },
+    "20261012094306-9d4e8bd25f0cd86c": {
+      "content_type": "text/html; charset=utf-8",
+      "original": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL.",
+      "path": "archive/wayback/978381ac44a54361c8bf81c2c9d5dbadf396f8ace5b00d0f8b104afe8a9b9003.bin",
+      "replay": "https://web.archive.org/web/20261012094306id_/https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL.",
+      "sha256": "978381ac44a54361c8bf81c2c9d5dbadf396f8ace5b00d0f8b104afe8a9b9003",
+      "status": "unreviewed candidate",
+      "timestamp": "20261012094306"
     }
   },
   "errors": [
     {
-      "error": "<urlopen error timed out>",
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "http://library.municode.com/tx/copperas_cove/codes/code_of_ordinances"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances"
     },
     {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTVIIIFIAD"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH16.5STBASIRE"
     },
     {
-      "error": "<urlopen error timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-25FE"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH17STSIPUGR"
     },
     {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-26SWPO"
-    },
-    {
-      "error": "<urlopen error timed out>",
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL"
     },
     {
-      "error": "<urlopen error timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
-      "timestamp": "20201016212804"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL."
     },
     {
       "error": "<urlopen error timed out>",
@@ -286,24 +402,33 @@
       "timestamp": "20230518000513"
     },
     {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
       "timestamp": "20231030092701"
     },
     {
-      "error": "Run budget exhausted",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE",
-      "timestamp": "20240604042408"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH7FIPRPR_ARTIVFI",
+      "timestamp": "20240702212811"
+    },
+    {
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
+      "timestamp": "20240804011906"
+    },
+    {
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=PTIICOOR_CH13UT_ARTIIWU_DIV1GE",
+      "timestamp": "20250115030403"
+    },
+    {
+      "error": "HTTP Error 404: NOT FOUND",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTVIIIFIAD",
+      "timestamp": "20250929065409"
     }
   ],
-  "last_attempt": "2026-12-01T04:17:55.705251+00:00",
+  "last_attempt": "2026-12-08T03:19:42.384655+00:00",
   "pending": {
-    "20201016212804-121c9d0d89541dcc": [
-      "20201016212804-121c9d0d89541dcc",
-      "20201016212804",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
-      "text/html"
-    ],
     "20230518000513-81a9866b877a7793": [
       "20230518000513-81a9866b877a7793",
       "20230518000513",
@@ -313,30 +438,6 @@
     "20231030092701-121c9d0d89541dcc": [
       "20231030092701-121c9d0d89541dcc",
       "20231030092701",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
-      "text/html"
-    ],
-    "20240604042408-670dd7d496223078": [
-      "20240604042408-670dd7d496223078",
-      "20240604042408",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE",
-      "text/html"
-    ],
-    "20240604080659-66bc5cb889e5d0f5": [
-      "20240604080659-66bc5cb889e5d0f5",
-      "20240604080659",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTIXLI_S3-66HE",
-      "text/html"
-    ],
-    "20240604153519-54dec00a74e0b531": [
-      "20240604153519-54dec00a74e0b531",
-      "20240604153519",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIICICO_DIV2RUMEORBU_SDIIIORBU_S2-57.3CIFOPUCO",
-      "text/html"
-    ],
-    "20240624124249-121c9d0d89541dcc": [
-      "20240624124249-121c9d0d89541dcc",
-      "20240624124249",
       "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
       "text/html"
     ],
@@ -358,43 +459,13 @@
       "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=PTIICOOR_CH13UT_ARTIIWU_DIV1GE",
       "text/html"
     ],
-    "20250727185400-5ddc73e6818812f9": [
-      "20250727185400-5ddc73e6818812f9",
-      "20250727185400",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL_DIV2DRCOPL",
-      "text/html"
-    ],
-    "20250728052944-81d2e82c57df5f65": [
-      "20250728052944-81d2e82c57df5f65",
-      "20250728052944",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH12OCLITARE_ARTIIIPEITVE",
-      "text/html"
-    ],
-    "20250805084621-228f38399e2dad4e": [
-      "20250805084621-228f38399e2dad4e",
-      "20250805084621",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH16.5STBASIRE",
-      "text/html"
-    ],
-    "20250815152838-47230bb20eef83d0": [
-      "20250815152838-47230bb20eef83d0",
-      "20250815152838",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH13OFMIPR_ARTIIILEINOB_S13-46ENREOPSE",
-      "text/html"
-    ],
-    "20260218022545-121c9d0d89541dcc": [
-      "20260218022545-121c9d0d89541dcc",
-      "20260218022545",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances",
-      "text/html"
-    ],
-    "20261012094306-9d4e8bd25f0cd86c": [
-      "20261012094306-9d4e8bd25f0cd86c",
-      "20261012094306",
-      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL.",
+    "20250929065409-da9b2ad7428c48f5": [
+      "20250929065409-da9b2ad7428c48f5",
+      "20250929065409",
+      "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTVIIIFIAD",
       "text/html"
     ]
   },
-  "pending_candidates": 16,
+  "pending_candidates": 6,
   "run_status": "partial"
 }
