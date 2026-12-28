@@ -490,28 +490,24 @@
   },
   "errors": [
     {
-      "error": "<urlopen error timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTIXLI_S3-66HE"
     },
     {
-      "error": "<urlopen error timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH17STSIPUGR"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH3ANFO_ARTVIRACO_S3-48RAVA"
     },
     {
-      "error": "<urlopen error timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH20ZO_ARTIVGEPR_S20-29ACBU"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC"
     },
     {
-      "error": "<urlopen error timed out>",
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-7BUCOREEE"
     },
     {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH4BUCOREAC_ARTIINGE_S4-8SAESIN"
-    },
-    {
-      "error": "<urlopen error timed out>",
-      "target": "https://www.copperascovetx.gov/files/pio/press_releases/04-20/Charter%20Review%20Committee%2004222020.pdf"
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "target": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=COOR_CH6CIDIPREMMA_ARTIIWACODRCOPL."
     },
     {
       "error": "HTTP Error 404: NOT FOUND",
@@ -519,7 +515,7 @@
       "timestamp": "20250929065409"
     }
   ],
-  "last_attempt": "2026-12-21T22:00:48.190740+00:00",
+  "last_attempt": "2026-12-28T23:29:40.631945+00:00",
   "pending": {
     "20250929065409-da9b2ad7428c48f5": [
       "20250929065409-da9b2ad7428c48f5",
