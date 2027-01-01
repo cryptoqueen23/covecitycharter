@@ -1,0 +1,77 @@
+[
+  {
+    "id": "TX-CN-XI-5",
+    "title": "Texas Constitution XI §5",
+    "es": "Constitución de Texas XI §5",
+    "type": "constitution",
+    "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.11.htm",
+    "summary": "Charter and ordinance consistency; home rule and amendment limits",
+    "summaryEs": "Límites de la carta municipal y autonomía",
+    "cases": [],
+    "jurisdiction": "texas",
+    "coverage": "source-reviewed-summary",
+    "observedDate": "2026-11-28",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "fullText": null,
+    "sha256": null
+  },
+  {
+    "id": "TX-LG-9",
+    "title": "Local Government Code Chapter 9",
+    "es": "Código de gobierno local capítulo 9",
+    "type": "statute",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.9.htm",
+    "summary": "Charter amendment, adoption, certification and recording",
+    "summaryEs": "Enmienda, adopción y registro",
+    "cases": [
+      "CC-008",
+      "CC-005"
+    ],
+    "jurisdiction": "texas",
+    "coverage": "source-reviewed-summary",
+    "observedDate": "2026-11-28",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "fullText": null,
+    "sha256": null
+  },
+  {
+    "id": "TX-LG-51",
+    "title": "Local Government Code Chapter 51",
+    "es": "Código de gobierno local capítulo 51",
+    "type": "statute",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.51.htm",
+    "summary": "Municipal powers, consistency with state law, home-rule authority and validation limitations",
+    "summaryEs": "Facultades municipales y límites",
+    "cases": [
+      "CC-009"
+    ],
+    "jurisdiction": "texas",
+    "coverage": "source-reviewed-summary",
+    "observedDate": "2026-11-28",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "fullText": null,
+    "sha256": null
+  },
+  {
+    "id": "TX-BCCA-2016",
+    "title": "BCCA Appeal Group v. City of Houston, 496 S.W.3d 1 (Tex. 2016)",
+    "es": "BCCA contra Houston (2016)",
+    "type": "judicial",
+    "jurisdiction": "texas",
+    "url": "https://www.txcourts.gov/media/1364029/130768.pdf",
+    "summary": "Home-rule preemption requires sufficiently clear legislative intent; evaluate statutory text and reasonable reconciliation.",
+    "summaryEs": "La preeminencia estatal requiere intención legislativa clara; evaluar el texto y la compatibilidad.",
+    "coverage": "source-reviewed-summary",
+    "observedDate": "2026-11-28",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "fullText": null,
+    "sha256": null,
+    "cases": [
+      "CC-009"
+    ]
+  }
+]

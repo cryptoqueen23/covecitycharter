@@ -1,0 +1,13 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {effectiveOn,municipalRecords,researchCandidate}=require('./legal-foundation');
+const law={jurisdiction:'texas',citation:'test fixture',effectiveDate:'2025-09-01',repealDate:'2026-09-01'};
+assert.equal(effectiveOn(law,'2025-08-31'),'not-effective');
+assert.equal(effectiveOn(law,'2025-09-01'),'effective');
+assert.equal(effectiveOn(law,'2026-09-01'),'not-effective');
+assert.equal(effectiveOn({},'2025-09-01'),'unknown');
+assert.equal(effectiveOn(law,'2025-02-30'),'unknown');
+assert.equal(municipalRecords([{municipality:'killeen'},{municipality:'gatesville'}],'killeen').length,1);
+assert.throws(()=>municipalRecords([],'other'));
+assert.equal(researchCandidate({municipality:'killeen',citation:'fixture'},law,'2025-09-01').status,'insufficient-evidence');
+console.log('Legal foundation tests passed');

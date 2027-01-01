@@ -5,7 +5,7 @@ from datetime import datetime,timezone
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'archive'/'official'
 HOSTS={'www.copperascovetx.gov','copperascovetx.gov'}
-SEEDS=['https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF','https://www.copperascovetx.gov/DocumentCenter','https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF']
+SEEDS=["https://www.copperascovetx.gov/DocumentCenter/View/822/2023-34-Canvassing-the-Returns-and-Declaring-the-Results-of-the-Special-Election-Held-on-November-7-2023-PDF",'https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF','https://www.copperascovetx.gov/DocumentCenter','https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF']
 def allowed(url):
     p=urllib.parse.urlsplit(url)
     return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and p.port in (None,443)

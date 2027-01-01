@@ -1,0 +1,54 @@
+{
+  "id": "CC-005",
+  "municipality": "copperas-cove",
+  "topic": "Majority vote and runoff withdrawal",
+  "status": "insufficient-evidence",
+  "finding": "Official November 20 and November 24 notices establish removal of Position 7 from scheduled runoff. Section 145.095 provides a cancellation mechanism for valid runoff withdrawal. Section 145.097 permits certain charter overrides subject to its exception; no present violation established.",
+  "sources": [
+    {
+      "citation": "Election Code 2.021–2.027",
+      "url": "https://tcss.legis.texas.gov/resources/EL/htm/EL.2.htm"
+    },
+    {
+      "citation": "Election Code 145.001, 145.005, 145.092–145.098",
+      "url": "https://tcss.legis.texas.gov/resources/EL/htm/EL.145.htm"
+    },
+    {
+      "citation": "SOS candidacy guidance",
+      "url": "https://www.sos.state.tx.us/elections/laws/candidacy.shtml"
+    },
+    {
+      "citation": "City initial runoff notice",
+      "url": "https://www.copperascovetx.gov/m/NewsFlash/Home/Detail/156"
+    },
+    {
+      "citation": "City revised notice",
+      "url": "https://www.copperascovetx.gov/DocumentCenter/View/7312/REVISED-Notice-of-Runoff-Election-PDF"
+    },
+    {
+      "citation": "Charter Article III",
+      "url": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTIIIELINRERE_S3.18RE"
+    },
+    {
+      "citation": "Local Government Code 9.004–9.005",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.9.htm"
+    },
+    {
+      "citation": "Texas Constitution XI.5",
+      "url": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=CN&Value=11.5"
+    }
+  ],
+  "missing": [
+    "Certified canvass",
+    "Signed acknowledged withdrawal with receipt timestamp",
+    "Signed resolution 2026-36",
+    "Complete operative charter and election filing calendar",
+    "SOS case-specific correspondence",
+    "Controlling judicial precedent and contest deadlines"
+  ],
+  "guidance": "Request case records and consult election counsel promptly about standing and deadlines. Prospective charter amendment is distinct from contesting 2026 results. No automatic AG referral.",
+  "es": {
+    "topic": "Mayoría electoral y retiro de candidato",
+    "finding": "El aviso municipal revisado elimina el cargo 7 de la segunda vuelta. No se ha demostrado una infracción legal."
+  }
+}

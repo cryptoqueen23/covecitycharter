@@ -1,0 +1,107 @@
+[
+  {
+    "id": "CC-008",
+    "en": "Golf course finances",
+    "es": "Finanzas del campo de golf",
+    "source": "Ordinance 2025-4",
+    "needed": "Budget amendments, fund balances, cart purchase authorization and actual payments",
+    "needed_es": "Modificaciones presupuestarias, saldos, autorización de carritos y pagos reales",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "CC-009",
+    "en": "Budget changes after fiscal year end",
+    "es": "Cambios presupuestarios después del cierre",
+    "source": "Ordinance 2026-32",
+    "needed": "Signed ordinance, Exhibit A, accounting entries and applicable policy",
+    "needed_es": "Ordenanza firmada, anexo A, asientos contables y política aplicable",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "CC-010",
+    "en": "Street maintenance fees",
+    "es": "Tarifas de mantenimiento vial",
+    "source": "Ordinance 2025-35",
+    "needed": "Fee collections, transfers, contracts and expenditures",
+    "needed_es": "Recaudación, transferencias, contratos y gastos",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "CC-011",
+    "en": "Water and sewer impact fees",
+    "es": "Tarifas de impacto de agua y alcantarillado",
+    "source": "Source collection pending",
+    "needed": "Fee studies, restricted fund ledgers and eligible projects",
+    "needed_es": "Estudios, libros de fondos restringidos y proyectos elegibles",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "CC-012",
+    "en": "Tax increment financing",
+    "es": "Financiamiento por incremento tributario",
+    "source": "Ordinance 2026-17",
+    "needed": "Approved plan, participation agreements, projections and actual payments",
+    "needed_es": "Plan aprobado, convenios, proyecciones y pagos reales",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "CC-002",
+    "en": "Financial safeguards",
+    "es": "Salvaguardas financieras",
+    "source": "Ordinance 2023-33; Resolution 2023-37",
+    "needed": "Prior and amended policies, budget approvals and transaction records",
+    "needed_es": "Políticas anteriores y modificadas, aprobaciones y transacciones",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  },
+  {
+    "id": "FIN-007",
+    "en": "Water and sewer revenues and transfers",
+    "es": "Ingresos y transferencias de agua y alcantarillado",
+    "source": "Source collection pending",
+    "needed": "Transaction ledgers, transfer authorizations and reconciliations",
+    "needed_es": "Libros contables, autorizaciones y conciliaciones",
+    "status": "research_lead",
+    "amounts": {
+      "budgeted": null,
+      "authorized": null,
+      "paid": null,
+      "commitments": null
+    }
+  }
+]

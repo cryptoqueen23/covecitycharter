@@ -1,0 +1,27 @@
+[
+  {
+    "id": "DATE-001",
+    "number": "2016-26",
+    "type": "date_conflict",
+    "printed": "2015-10-06",
+    "related": "2016-02-10",
+    "pages": [
+      2,
+      4
+    ],
+    "en": "The printed adoption date precedes the attached TxDOT request. Obtain the certified ordinance, minutes and publication record.",
+    "es": "La fecha de aprobación impresa precede la solicitud adjunta de TxDOT. Solicitar la ordenanza certificada, actas y publicación.",
+    "status": "documented_discrepancy"
+  },
+  {
+    "id": "EXHIBIT-001",
+    "number": "2019-49",
+    "type": "missing_attachment",
+    "pages": [
+      1
+    ],
+    "en": "Exhibits A and B are referenced but absent from the supplied scan. Request both election contracts.",
+    "es": "Los anexos A y B se mencionan pero no aparecen en la copia recibida. Solicitar ambos contratos electorales.",
+    "status": "missing_from_supplied_copy"
+  }
+]

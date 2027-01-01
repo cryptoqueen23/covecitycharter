@@ -1,0 +1,55 @@
+{
+  "id": "CC-006",
+  "municipality": "copperas-cove",
+  "topic": "Recall and judicial enforcement",
+  "status": "insufficient-evidence",
+  "finding": "Ordinance 2023-33 and current codification document repeal of section 3.18, approved November 7, 2023. Sections 3.09 and 3.13–3.17 retain recall procedures. Loss of an independently enforceable judicial remedy is not established.",
+  "sources": [
+    {
+      "citation": "Charter Article III",
+      "url": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTIIIELINRERE_S3.18RE"
+    },
+    {
+      "citation": "Ordinance 2023-33 page 2",
+      "url": "https://www.copperascovetx.gov/DocumentCenter/View/317/2023-33-Ordering-a-Special-Election-for-November-7-2023-PDF"
+    },
+    {
+      "citation": "Texas Local Government Code 21.101 (limited general-law scope)",
+      "url": "https://statutes.capitol.texas.gov/?artSec=21.021&chapter=LG.21&code=LG&tab=1"
+    },
+    {
+      "citation": "Court-filed brief citing In re Jones and Blanchard; not judicial opinion",
+      "url": "https://dev-search.txcourts.gov/SearchMedia.aspx?DT=BRIEFS&MediaID=67546b0b-62ad-4fe9-98d2-e2787186eebd&MediaVersionID=6b33ff42-5577-4d0c-8f68-3f3fe5f17076&coa=cossup"
+    }
+  ],
+  "duties": [
+    {
+      "section": "3.09",
+      "actor": "city secretary",
+      "deadline": "20 business days after filing",
+      "action": "Examine petition; certify results at next regular council meeting; allow 10 days to cure insufficiency once."
+    },
+    {
+      "section": "3.13(c)",
+      "actor": "city council",
+      "action": "Order and hold recall election on next feasible lawful date after sufficient certification, subject to limitations."
+    }
+  ],
+  "threshold": {
+    "fraction": 0.025,
+    "denominator": "qualified voters registered at last general city election",
+    "verifiedCount": null
+  },
+  "missing": [
+    "Certified 2023 ballot and canvass",
+    "Verified complete pre-amendment charter",
+    "Actual judicial opinions and statutory mandamus jurisdiction",
+    "Certified registered voter count",
+    "Recall petition and certification records"
+  ],
+  "guidance": "Verify grounds, signature rules, timing and registered voter count before circulating. Seek election counsel promptly if mandatory duties are not performed. No automatic AG referral.",
+  "es": {
+    "topic": "Revocación de funcionarios electos",
+    "finding": "Se derogó la sección 3.18 en 2023; permanecen los procedimientos de revocación. No se ha demostrado la pérdida de todos los recursos judiciales."
+  }
+}

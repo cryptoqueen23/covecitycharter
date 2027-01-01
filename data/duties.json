@@ -1,0 +1,38 @@
+[
+  {
+    "id": "D-001",
+    "role": "City Secretary",
+    "role_es": "Secretaría municipal",
+    "en": "Publish election notices and maintain election records",
+    "es": "Publicar avisos electorales y conservar registros",
+    "authority": "Ordinance 2019-6, §3, PDF p. 2",
+    "scope": "2019 special election only",
+    "scope_es": "Solo elección especial de 2019",
+    "needed": "Notices, publication records and retention documentation",
+    "needed_es": "Avisos, publicaciones y documentación de conservación"
+  },
+  {
+    "id": "D-002",
+    "role": "City Council / City",
+    "role_es": "Concejo / Ciudad",
+    "en": "Determine dates and locations if a runoff is required",
+    "es": "Determinar fechas y lugares si se requiere segunda vuelta",
+    "authority": "2019-6 election contract, §IV, PDF p. 10",
+    "scope": "2019 contract; current applicability unverified",
+    "scope_es": "Contrato de 2019; vigencia actual sin verificar",
+    "needed": "Runoff determination, election orders and current contract",
+    "needed_es": "Determinación, órdenes electorales y contrato vigente"
+  },
+  {
+    "id": "D-003",
+    "role": "County contracting officer",
+    "role_es": "Funcionario electoral del condado",
+    "en": "Conduct a required runoff",
+    "es": "Celebrar la segunda vuelta requerida",
+    "authority": "2019-6 election contract, §IV(a), PDF p. 10",
+    "scope": "Conditional duty under 2019 contract",
+    "scope_es": "Deber condicional bajo contrato de 2019",
+    "needed": "Evidence that the trigger occurred and election records",
+    "needed_es": "Evidencia de la condición y registros electorales"
+  }
+]

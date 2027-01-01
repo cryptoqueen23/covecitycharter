@@ -1,0 +1,66 @@
+{
+  "id": "CC-004",
+  "municipality": "copperas-cove",
+  "topic": "RV, trailer and private-property parking",
+  "status": "insufficient-evidence",
+  "scope": "Parking regulation, not RV habitation",
+  "sources": [
+    {
+      "citation": "Ordinance 2015-01 p.4",
+      "url": "https://www.copperascovetx.gov/DocumentCenter/View/677/2015-01-Amending-Chapter-20-Zoning-Ordinance-PDF",
+      "status": "historical"
+    },
+    {
+      "citation": "Historical section 20-24",
+      "url": "https://online.encodeplus.com/regs/copperascove-tx/doc-viewer.aspx?secid=384",
+      "status": "historical"
+    },
+    {
+      "citation": "Ordinance 2023-36 zoning text, secondary reproduction",
+      "url": "https://www.zoneomics.com/code/copperas-cove-TX/chapter_4",
+      "status": "secondary"
+    },
+    {
+      "citation": "City Code Compliance public guidance",
+      "url": "https://www.copperascovetx.gov/227/Code-Compliance"
+    },
+    {
+      "citation": "Texas Local Government Code 601.001, 2022 reproduction",
+      "url": "https://law.justia.com/codes/texas/2022/local-government-code/title-14/subtitle-a/chapter-601/subchapter-a/section-601-001/",
+      "status": "secondary",
+      "officialVerificationPending": true
+    },
+    {
+      "citation": "2018 police parking announcement",
+      "url": "https://nextdoor.com/agency-post/tx/copperas-cove-police-department/parking-74331745/",
+      "status": "historical"
+    }
+  ],
+  "finding": "State law expressly grants municipal private-property motor vehicle parking regulatory authority. No direct conflict established. Historical zoning and city public guidance differ in descriptions of surfaces and driveway connections; current signed text needed.",
+  "leads": [
+    {
+      "id": "CC-004-A",
+      "topic": "Parking surface and driveway guidance",
+      "status": "insufficient-evidence"
+    },
+    {
+      "id": "CC-004-B",
+      "topic": "Historical inspection-certificate language versus state inspection reform",
+      "status": "not-evaluated",
+      "note": "Verify enacted state reform, current local text and applicability; no finding."
+    }
+  ],
+  "missing": [
+    "Signed 2023-36 and subsequent amendments",
+    "Current traffic chapter and signed 2018-03",
+    "Current official state statute and inspection reform",
+    "Enforcement records, citations and appeal procedures",
+    "Controlling precedent"
+  ],
+  "guidance": "Request the precise current ordinance and written basis for a citation. Preserve photographs, notices and dates; comply with applicable deadlines and seek legal advice before contesting or disregarding a requirement. AG jurisdiction not established.",
+  "es": {
+    "topic": "Estacionamiento de vehículos recreativos y remolques",
+    "finding": "La ley estatal autoriza la regulación municipal del estacionamiento en propiedad privada. No se ha demostrado un conflicto directo.",
+    "guidance": "Solicite la disposición vigente y el fundamento escrito de cualquier citación. Respete los plazos y busque asesoramiento legal."
+  }
+}

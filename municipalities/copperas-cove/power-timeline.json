@@ -1,0 +1,21 @@
+[
+  {
+    "id": "CC-P001",
+    "municipality": "copperas-cove",
+    "date": "2023-11-07",
+    "dateType": "voter approval date; effective date not verified",
+    "topic": "Recall judicial enforcement provision",
+    "es": "Disposición de ejecución judicial de revocación",
+    "citation": "Charter §3.18; Ordinance 2023-33",
+    "before": "Express charter provision for judicial intervention following council failure to order recall election (historical text requires verification).",
+    "after": "Section 3.18 reserved; other recall provisions remain.",
+    "classification": "documented repeal; transfer of authority not established",
+    "sourceUrl": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH_ARTIIIELINRERE_S3.18RE",
+    "relatedCase": "CC-006",
+    "missing": [
+      "Complete authenticated pre-amendment text",
+      "Effective date",
+      "Controlling judicial remedies"
+    ]
+  }
+]

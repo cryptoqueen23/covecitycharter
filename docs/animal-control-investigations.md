@@ -1,0 +1,3 @@
+# CC-002 and CC-003
+
+Council packet language is documentary evidence, not proof of signed enactment or enforcement. HSC 823.004 requires scanning; it does not itself mandate implantation or expressly prohibit a local mandate. HSC 826.033 permits specified impoundment and boarding fees. Verify official current statute, signed ordinances, effective dates, procedures, veterinary rules and controlling precedent before classification. No constitutional violation established. No automatic AG routing. Sources and gaps are recorded in individual case files. No original evidence files downloaded in this cycle.

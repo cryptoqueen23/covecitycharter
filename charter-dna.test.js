@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict');const {compareWords}=require('./charter-dna.js');
+for(const [a,b] of [['The council shall act.','The council may act.'],['','new'],['old',''],['Artículo 6.','Artículo 6.'],['a b a','a a b']]){const r=compareWords(a,b);assert.equal(r.filter(x=>x.kind!=='added').map(x=>x.text).join(''),a);assert.equal(r.filter(x=>x.kind!=='removed').map(x=>x.text).join(''),b);}
+assert.deepEqual(compareWords('shall','may'),[{kind:'removed',text:'shall'},{kind:'added',text:'may'}]);assert.throws(()=>compareWords('a '.repeat(1100),'b '.repeat(1100)));console.log('Charter DNA tests passed');

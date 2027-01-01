@@ -1,0 +1,48 @@
+{
+  "id": "CC-009",
+  "municipality": "copperas-cove",
+  "topic": "Municipal licensing and regulatory preemption",
+  "status": "insufficient-evidence",
+  "sources": [
+    {
+      "citation": "HB 2127 enrolled",
+      "url": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB02127F.HTM"
+    },
+    {
+      "citation": "LG 51.002",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.51.htm"
+    },
+    {
+      "citation": "HSC chapter 342",
+      "url": "https://statutes.capitol.texas.gov/?artSec=342.001&chapter=HS.342&code=HS&tab=1"
+    },
+    {
+      "citation": "Building Department requirements",
+      "url": "https://www.copperascovetx.gov/215/Building-Department"
+    },
+    {
+      "citation": "State v Houston, 03-23-00531-CV, July 18 2025, opinion reproduction",
+      "url": "https://law.justia.com/cases/texas/third-court-of-appeals/2025/03-23-00531-cv.html"
+    }
+  ],
+  "finding": "HB 2127 effective 2023-09-01 restricts specified occupied fields subject to express statutory authority and exceptions. Local sanitation authority is expressly provided by HSC 342. No specific municipal conflict established. July 2025 appeal dismissed facial challenge for jurisdiction, not merits; subsequent history unverified.",
+  "leads": [
+    "Annual contractor registration",
+    "Electrical, plumbing and mechanical licensing versus permits",
+    "Irrigation inspection in ETJ",
+    "Medical professional licensing versus premises regulation",
+    "Building permit exemptions and fees"
+  ],
+  "missing": [
+    "Current signed municipal ordinances and fee schedules",
+    "Trade-specific statutory authority and exemptions",
+    "ETJ boundaries and enabling authority",
+    "Subsequent appellate history and current statutory amendments",
+    "Evidence of injury and enforcement"
+  ],
+  "guidance": "Obtain written legal basis and preserve notices. Consult counsel on applicable chapter 102A standing, notice, deadlines, fees and remedies; no automatic AG referral or permission to disregard requirements.",
+  "es": {
+    "topic": "Licencias municipales y preeminencia estatal",
+    "finding": "La ley estatal limita ciertas regulaciones locales, con excepciones. No se ha demostrado un conflicto específico."
+  }
+}

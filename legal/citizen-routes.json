@@ -1,0 +1,57 @@
+[
+  {
+    "id": "records",
+    "title": "Public information request",
+    "es": "Solicitud de información pública",
+    "citation": "Texas Government Code Chapter 552",
+    "url": "https://www.texasattorneygeneral.gov/open-government/members-public",
+    "note": "Request existing records from their custodian. The AG open-government process has specific procedures; verify applicable deadlines.",
+    "noteEs": "Solicite documentos existentes a su custodio. Verifique los procedimientos y plazos aplicables."
+  },
+  {
+    "id": "authority",
+    "title": "Clarification of municipal authority",
+    "es": "Aclaración de autoridad municipal",
+    "citation": "Municipal charter and applicable law",
+    "url": "https://statutes.capitol.texas.gov/",
+    "note": "Ask the city for its written legal basis. A request for explanation is distinct from a public information request.",
+    "noteEs": "Solicite el fundamento jurídico escrito. Una explicación no equivale a una solicitud de documentos."
+  },
+  {
+    "id": "meetings",
+    "title": "Open meetings concern",
+    "es": "Reuniones públicas",
+    "citation": "Texas Government Code Chapter 551",
+    "url": "https://www.texasattorneygeneral.gov/open-government",
+    "note": "Preserve notices, agendas and minutes. Verify enforcement jurisdiction and remedies before filing.",
+    "noteEs": "Conserve avisos, agendas y actas. Verifique jurisdicción y recursos."
+  },
+  {
+    "id": "amendment",
+    "title": "Charter amendment",
+    "es": "Enmienda de carta municipal",
+    "citation": "Local Government Code Chapter 9",
+    "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.9.htm",
+    "note": "Verify petition thresholds, election timing and constitutional restrictions before circulating a petition.",
+    "noteEs": "Verifique firmas, fechas electorales y restricciones constitucionales."
+  },
+  {
+    "id": "recall",
+    "title": "Recall procedure",
+    "es": "Procedimiento de revocación",
+    "citation": "Current municipal charter",
+    "url": "https://library.municode.com/tx/copperas_cove/codes/code_of_ordinances?nodeId=CH",
+    "note": "Copperas Cove reference only. Verify current charter, eligibility, signature rules and deadlines; do not reuse across cities.",
+    "noteEs": "Referencia exclusiva de Copperas Cove. Verifique requisitos y plazos.",
+    "municipality": "copperas-cove"
+  },
+  {
+    "id": "appeal",
+    "title": "Administrative appeal or judicial remedy",
+    "es": "Recurso administrativo o judicial",
+    "citation": "Applicable statute, ordinance and court rules",
+    "url": "https://www.txcourts.gov/",
+    "note": "Seek timely legal advice on standing, jurisdiction, exhaustion, immunity, mandamus and deadlines. No automatic AG referral.",
+    "noteEs": "Busque asesoramiento jurídico sobre jurisdicción, legitimación y plazos."
+  }
+]

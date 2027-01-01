@@ -1,0 +1,3 @@
+# CC-006
+
+The election order and current codification corroborate repeal of section 3.18. This is a documented textual change, not a finding that all judicial remedies were eliminated. Sections 3.09 and 3.13 retain mandatory duties subject to applicable requirements and section 3.15. The 2.5% threshold uses registered qualified voters at the last general city election, not turnout. General-law recall provisions in LG 21.101 have limited scope and are not the basis for this city's threshold. Court briefs are research leads, not precedent. Retrieve actual opinions and verify jurisdiction before advising mandamus. No petition or complaint submitted; no original archival bytes added.
